@@ -1,0 +1,65 @@
+id	quantity	value	low	high	n	study	year	url	read	where	note	second_read
+1	kappa PTSD adult pooled	0.67	0.59	0.75		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+2	kappa PTSD Dallas	0.63	0.48	0.75		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+3	kappa PTSD Houston	0.69	0.59	0.78		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 1, 2		yes
+4	kappa autism pooled	0.69	0.58	0.79		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 4		yes
+5	kappa ADHD pooled	0.61	0.51	0.71		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 4		yes
+6	kappa major neurocognitive pooled	0.78	0.68	0.88		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+7	kappa complex somatic Mayo	0.61	0.4	0.77		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+8	kappa bipolar I pooled	0.56	0.45	0.67		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+9	kappa bipolar I Mayo	0.73	0.57	0.85		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+10	kappa bipolar I UTSA	0.27	0.08	0.44		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+11	kappa schizophrenia pooled	0.46	0.34	0.59		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+12	kappa schizophrenia CAMH	0.5	0.33	0.64		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+13	kappa schizophrenia UTSA	0.39	0.15	0.58		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+14	kappa borderline pooled	0.54	0.43	0.66		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+15	kappa borderline CAMH	0.75	0.55	0.88		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+16	kappa borderline Houston	0.34	0.18	0.51		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+17	kappa major depression pooled	0.28	0.2	0.35		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+18	kappa major depression Dallas	0.27	0.11	0.43		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+19	kappa major depression Houston	0.25	0.13	0.36		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+20	kappa major depression UCLA	0.42	0.26	0.55		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+21	kappa major depression UTSA	0.13	-0.06	0.3		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+22	kappa generalised anxiety Penn	0.2	0.02	0.36		Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2		yes
+23	major depression prevalence at the four sites	0.37; 0.36; 0.28; 0.19				Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	Table 2	clinic samples enriched by design	yes
+24	diagnoses by band: very good, good, questionable, unacceptable	5; 9; 6; 3			23	Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	text	8 more lacked precision	yes
+25	label bands	0.60-0.79 very good; 0.40-0.59 good; 0.20-0.39 questionable				Regier	2013	https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070999	full text	abstract		yes
+26	interval between interviews	4 hours to 2 weeks			2246	Clarke	2013	https://psychiatryonline.org/doi/10.1176/appi.ajp.2012.12070998	full text	methods	2,246 enrolled; over 86% returned	yes
+27	planned standard	0.4-0.6 realistic goal; 0.2-0.4 acceptable; 0.6-0.8 cause for celebration				Kraemer	2012	https://psychiatryonline.org/doi/10.1176/appi.ajp.2011.11010050	full text	text		yes
+28	DSM-III bar for good agreement	above 0.7				Spitzer	2012	https://psychiatryonline.org/doi/10.1176/appi.ajp.2012.12010083	full text	letter		yes
+29	DSM-III phase one kappa, separate interviews; joint interviews	0.66; 0.78			281	Spitzer	1979	https://psychiatryonline.org/doi/10.1176/ajp.136.6.815	abstract	abstract	one figure for all Axis I classes	yes
+30	DSM-III trial: clinicians chose patients, blinding not enforced					Kraemer reply	2012	https://psychiatryonline.org/doi/10.1176/appi.ajp.2012.12010083r	full text	letter		yes
+33	SCID retest kappa major depression, patients	0.64			390	Williams 1992 via Segal	1994	https://agingandmentalhealthlab.uccs.edu/sites/g/files/kjihxj1911/files/inline-files/Reliability-SCID-review-1994.pdf	full text	table	secondary source; base rate 31%	yes
+34	SCID retest kappa major depression, not patients	0.42			202	Williams 1992 via Segal	1994	https://agingandmentalhealthlab.uccs.edu/sites/g/files/kjihxj1911/files/inline-files/Reliability-SCID-review-1994.pdf	full text	table	secondary source; base rate 4%	yes
+35	ADIS-IV retest kappa major depression as principal diagnosis	0.67			362	Brown	2001	https://people.bu.edu/tabrown/Manuscripts/Brown%20Di%20Nardo%20et%20al%202001.pdf	full text	table	anxiety clinic; not used in README	yes
+36	depression: distinct profiles	1030			3703	Fried	2015	https://pmc.ncbi.nlm.nih.gov/articles/PMC4397113	full text	results		yes
+37	depression: profiles held by one person	501			3703	Fried	2015	https://pmc.ncbi.nlm.nih.gov/articles/PMC4397113	full text	results	13.5% of people	yes
+38	depression: commonest profile, no symptom above cut	1.78%			3703	Fried	2015	https://pmc.ncbi.nlm.nih.gov/articles/PMC4397113	full text	Table 2		yes
+39	depression: symptoms per person, mean and SD	6.03; 2.75			3703	Fried	2015	https://pmc.ncbi.nlm.nih.gov/articles/PMC4397113	full text	results	item means and SDs in Table 1 typed into check.py	yes
+40	PTSD: patterns observed	2181			3511	Bryant	2023	https://pmc.ncbi.nlm.nih.gov/articles/PMC9856854	full text	results		yes
+41	PTSD: people with a pattern nobody else had	1935 (55.1%)			3511	Bryant	2023	https://pmc.ncbi.nlm.nih.gov/articles/PMC9856854	full text	results	questionnaires, no structured interview	yes
+42	PTSD: possible combinations DSM-IV; DSM-5	79794; 636120				Galatzer-Levy	2013	https://www.psychologicalscience.org/journals/perspectives/1745691613504115/	abstract	abstract	recounted in check.py	recalculated
+43	prospective stability schizophrenia	0.9	0.85	0.95	1603	Fusar-Poli	2016	https://pmc.ncbi.nlm.nih.gov/articles/PMC5049518	full text	Table 2	people who recovered count as keeping the diagnosis	yes
+44	prospective stability affective psychoses	0.84	0.79	0.89	1705	Fusar-Poli	2016	https://pmc.ncbi.nlm.nih.gov/articles/PMC5049518	full text	Table 2		yes
+45	prospective stability psychosis not otherwise specified	0.36	0.27	0.45	457	Fusar-Poli	2016	https://pmc.ncbi.nlm.nih.gov/articles/PMC5049518	full text	Table 2		yes
+46	schizophrenia spectrum: baseline to year 10, kept; found at first	89.2%; 53.0%			470	Bromet	2011	https://pmc.ncbi.nlm.nih.gov/articles/PMC3589618	full text	Table 2	printed as schizophrenia, but its n of 234 is the spectrum (49.8% of 470)	yes
+47	bipolar: kept; found at first	77.8%; 68.1%			470	Bromet	2011	https://pmc.ncbi.nlm.nih.gov/articles/PMC3589618	full text	Table 2		yes
+48	psychotic depression: kept; found at first	45.0%; 69.2%			470	Bromet	2011	https://pmc.ncbi.nlm.nih.gov/articles/PMC3589618	full text	Table 2		yes
+49	any change of diagnosis in ten years	50.7%			470	Bromet	2011	https://pmc.ncbi.nlm.nih.gov/articles/PMC3589618	full text	abstract		yes
+50	same ICD; same DSM diagnosis at about ten years	59.6%; 55.3%			403	Heslin	2015	https://pmc.ncbi.nlm.nih.gov/articles/PMC4595854	full text	results	Table 4 not visible	yes
+51	20-year outcome R2 from DSM diagnosis: recovery; remission; employment; social	0.14; 0.25; 0.09; 0.06			316	Martin	2021	https://pmc.ncbi.nlm.nih.gov/articles/PMC8379532	full text	Table 3	Table 3. First reading had 0.17 for recovery, which is the next column	yes
+52	factor correlation internalising with externalising before; after p	0.328; -0.471			1000	Caspi	2014	https://pmc.ncbi.nlm.nih.gov/articles/PMC4209412	full text	models A and B prime		yes
+53	fit: correlated factors; bifactor; one factor (CFI)	0.962; 0.966; 0.875			1000	Caspi	2014	https://pmc.ncbi.nlm.nih.gov/articles/PMC4209412	full text	results		yes
+55	more than one kind of disorder by 45	737 of 869			1013	Caspi	2020	https://pmc.ncbi.nlm.nih.gov/articles/PMC7175086/	full text	results		yes
+56	p scores across models, correlation at least	0.95 or more for four models; 0.69 to 0.92 for the rest				Caspi	2023	https://pmc.ncbi.nlm.nih.gov/articles/PMC10794018/	full text	results	sample of 2,066 at age 18	yes
+57	studies preferring bifactor	95%			56	Greene	2019	https://gwern.net/doc/psychiatry/2019-greene.pdf	full text	review section	fit measures often preferred it when untrue; BIC did better	yes
+58	random data sets a bifactor model fitted closely	63.5% at Y2/N <= .05; 27.0% at .03; 0.9% at .01			1000	Bonifay	2015	https://escholarship.org/content/qt5j04v50q/qt5j04v50q_noSplash_7cbc69033348afa5fb249f2fad1b129b.pdf	full text	Table 5.2	one-factor model 2.3%, 0.3%, 0.0%; exploratory two-factor model 79.0%, 36.1%, 1.4%	yes
+59	omega hierarchical of p in NESARC	0.72; 0.73			43093	Forbes	2021	https://moffittcaspi.trinity.duke.edu/sites/moffittcaspi.trinity.duke.edu/files/Forbes%20J%20Ab%20Psych%202021.pdf	full text	Table 3		yes
+61	genetic loci whose effect does not run through p	69 against 2				Grotzinger	2022	https://pmc.ncbi.nlm.nih.gov/articles/PMC9117465	full text	Table 2	loci that do not fit p against loci for p, hierarchical model; 11 disorders	yes
+62	genetic hierarchical model fit CFI in 14 disorders	0.959			1056201	Grotzinger	2025	https://pmc.ncbi.nlm.nih.gov/articles/PMC12779569	full text	results	n is cases; fits, so not all genetic evidence is against p	yes
+63	common cause against mutual links, fit CFI for p	0.749; 0.795			1482	Aristodemou	2023	https://pmc.ncbi.nlm.nih.gov/articles/PMC11136614	full text	results	both poor	yes
+64	positive correlations without a common cause					van der Maas	2006	https://pubmed.ncbi.nlm.nih.gov/17014305/	abstract	abstract		yes
+65	same argument for p					van Bork	2017	https://pure.uva.nl/ws/files/22217323/0959354317737185.pdf	full text	text		yes
+66	Ising network equals latent trait model					Marsman	2018	https://www.pubmed.gov/29111774/	abstract	abstract	also Epskamp, arXiv 1609.02818	yes
+68	profile skew follows from checklist definitions, simulated and seen in four data sets				155474	Spiller	2024	https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2821872	abstract	abstract	nearest earlier work to our profile check	yes
+69	kappa changes with prevalence					Kraemer 1979; Feinstein and Cicchetti 1990, as cited there	2014	https://pmc.ncbi.nlm.nih.gov/articles/PMC4236536	full text	text	standard result	yes
